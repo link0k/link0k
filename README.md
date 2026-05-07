@@ -31,5 +31,5 @@
 ### 📫 联系方式
 
 - **邮箱**: [466753353@qq.com](mailto:466753353@qq.com)
-- **个人网站**: [link0k.github.io](https://link0k.github.io/)
+- **个人网站**: [link0k.github.io/personal-website](https://link0k.github.io/personal-website/)
 - **GitHub**: [github.com/link0k](https://github.com/link0k)
